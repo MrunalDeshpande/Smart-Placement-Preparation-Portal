@@ -1,0 +1,1 @@
+const router=require('express').Router(); const c=require('../controllers/aptitudeController'); const auth=require('../middleware/auth'); router.get('/questions',c.questions); router.post('/attempts',auth,c.submit); module.exports=router;

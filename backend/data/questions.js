@@ -1,0 +1,8 @@
+module.exports = [
+ { id:'q1', category:'Quantitative Aptitude', difficulty:'Easy', question:'What is 25% of 240?', options:['40','50','60','80'], answer:2, explanation:'25% means one-fourth. 240 ÷ 4 = 60.' },
+ { id:'q2', category:'Logical Reasoning', difficulty:'Easy', question:'Find the next number: 3, 6, 12, 24, __', options:['30','36','48','54'], answer:2, explanation:'Each term is multiplied by 2. 24 × 2 = 48.' },
+ { id:'q3', category:'Verbal Ability', difficulty:'Easy', question:'Choose the grammatically correct sentence.', options:['She go to college.','She goes to college.','She going college.','She gone to college.'], answer:1, explanation:'With the singular subject “she”, use “goes” in the simple present.' },
+ { id:'q4', category:'Quantitative Aptitude', difficulty:'Medium', question:'A product costs ₹800 after a 20% discount. What was its marked price?', options:['₹900','₹960','₹1,000','₹1,200'], answer:2, explanation:'₹800 is 80% of marked price. 800 ÷ 0.8 = ₹1,000.' },
+ { id:'q5', category:'Logical Reasoning', difficulty:'Medium', question:'If all roses are flowers and some flowers fade quickly, which statement must be true?', options:['All roses fade quickly','Some roses fade quickly','All roses are flowers','No flowers are roses'], answer:2, explanation:'The first statement directly guarantees that all roses are flowers.' },
+ { id:'q6', category:'Verbal Ability', difficulty:'Medium', question:'Choose the synonym of “ concise ”.', options:['Brief','Confusing','Lengthy','Unclear'], answer:0, explanation:'Concise means brief and expressing something in few words.' }
+];
